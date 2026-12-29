@@ -6,4 +6,5 @@ export const SETS = [
   { id: 'n03', date: '2027-01-15', en: ['Cloud storage', 'Why renaming one folder took 2,001 requests: 16 pages with code to run and interview questions'], hi: ['Cloud storage', 'Ek folder rename, 2,001 requests: 16 pages, code aur interview ke sawaal ke saath'] },
   { id: 'n04', date: '2027-01-22', en: ['Partitions', 'And batch or streaming: 16 pages with SQL to run and interview questions'], hi: ['Partitions', 'Aur batch ya streaming: 16 pages, SQL aur interview ke sawaal ke saath'] },
   { id: 'n05', date: '2027-01-29', en: ['The order SQL runs in', 'And the mistakes it explains: 16 pages with SQL to run and interview questions'], hi: ['SQL kis order mein chalta hai', 'Aur kaunsi galtiyan isi se hoti hain: 16 pages, SQL aur interview ke sawaal ke saath'] },
+  { id: 'n06', date: '2027-02-05', en: ['NULL and ranking', 'Missing rows, ties and who is second: 16 pages with SQL to run and interview questions'], hi: ['NULL aur ranking', 'Gayab rows, barabari aur number 2 kaun: 16 pages, SQL aur interview ke sawaal ke saath'] },
 ];
