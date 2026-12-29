@@ -2,4 +2,5 @@
 // Add a line here together with its two files: the PDF of n01 is pdf/n01-en.pdf in English and pdf/n01-hi.pdf in Hinglish.
 export const SETS = [
   { id: 'n01', date: '2027-01-01', en: ['Data pipelines', '16 pages, with SQL to run and interview questions'], hi: ['Data pipeline', '16 pages, SQL aur interview ke sawaal ke saath'] },
+  { id: 'n02', date: '2027-01-08', en: ['File formats', 'JSON, CSV or Parquet: 16 pages with SQL to run and interview questions'], hi: ['File formats', 'JSON, CSV ya Parquet: 16 pages, SQL aur interview ke sawaal ke saath'] },
 ];
