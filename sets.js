@@ -3,4 +3,5 @@
 export const SETS = [
   { id: 'n01', date: '2027-01-01', en: ['Data pipelines', '16 pages, with SQL to run and interview questions'], hi: ['Data pipeline', '16 pages, SQL aur interview ke sawaal ke saath'] },
   { id: 'n02', date: '2027-01-08', en: ['File formats', 'JSON, CSV or Parquet: 16 pages with SQL to run and interview questions'], hi: ['File formats', 'JSON, CSV ya Parquet: 16 pages, SQL aur interview ke sawaal ke saath'] },
+  { id: 'n03', date: '2027-01-15', en: ['Cloud storage', 'Why renaming one folder took 2,001 requests: 16 pages with code to run and interview questions'], hi: ['Cloud storage', 'Ek folder rename, 2,001 requests: 16 pages, code aur interview ke sawaal ke saath'] },
 ];
