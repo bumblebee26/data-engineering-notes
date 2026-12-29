@@ -7,4 +7,5 @@ export const SETS = [
   { id: 'n04', date: '2027-01-22', en: ['Partitions', 'And batch or streaming: 16 pages with SQL to run and interview questions'], hi: ['Partitions', 'Aur batch ya streaming: 16 pages, SQL aur interview ke sawaal ke saath'] },
   { id: 'n05', date: '2027-01-29', en: ['The order SQL runs in', 'And the mistakes it explains: 16 pages with SQL to run and interview questions'], hi: ['SQL kis order mein chalta hai', 'Aur kaunsi galtiyan isi se hoti hain: 16 pages, SQL aur interview ke sawaal ke saath'] },
   { id: 'n06', date: '2027-02-05', en: ['NULL and ranking', 'Missing rows, ties and who is second: 16 pages with SQL to run and interview questions'], hi: ['NULL aur ranking', 'Gayab rows, barabari aur number 2 kaun: 16 pages, SQL aur interview ke sawaal ke saath'] },
+  { id: 'n07', date: '2027-02-12', en: ['Duplicates and visits', 'Why DISTINCT kept both rows: 16 pages with SQL to run and interview questions'], hi: ['Duplicates aur visits', 'DISTINCT lagaya, phir bhi do rows: 16 pages, SQL aur interview ke sawaal ke saath'] },
 ];
